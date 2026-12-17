@@ -1,3 +1,4 @@
+// Rainy streets reward the friend who waits under the same awning.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
